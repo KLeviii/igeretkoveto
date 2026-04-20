@@ -28,7 +28,7 @@ export function PromiseCard({ promise }: { promise: PromiseDoc }) {
           )}
         </div>
 
-        <h2 className="mb-2 text-sm font-semibold leading-snug text-slate-900 group-hover:text-blue-700 transition-colors">
+        <h2 className="font-display mb-2 text-[0.9375rem] font-semibold leading-snug text-slate-900 group-hover:text-blue-700 transition-colors" style={{ fontVariationSettings: "'opsz' 14, 'SOFT' 10" }}>
           {promise.title}
         </h2>
 

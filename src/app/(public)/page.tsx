@@ -90,7 +90,9 @@ export default function HomePage() {
       {/* Header */}
       <header className="border-b border-slate-200 bg-slate-900 px-4 py-6 text-white">
         <div className="mx-auto max-w-6xl">
-          <h1 className="text-2xl font-bold tracking-tight">Ígéret Követő</h1>
+          <h1 className="font-display text-3xl font-bold tracking-tight" style={{ fontVariationSettings: "'opsz' 48, 'SOFT' 20" }}>
+            Ígéret Követő
+          </h1>
           <p className="mt-1 text-sm text-slate-400">
             A TISZA párt vállalásainak nyomon követése · 2026–2030
           </p>
