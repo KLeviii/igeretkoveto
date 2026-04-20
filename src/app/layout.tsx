@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
-import { Fraunces, Plus_Jakarta_Sans } from "next/font/google";
+import { Poppins, Plus_Jakarta_Sans } from "next/font/google";
 import { Providers } from "./providers";
 import "./globals.css";
 
-// Editorial serif — used for the site name, hero titles, promise headings
-const fraunces = Fraunces({
+// Display sans — used for the site name, hero titles, promise headings
+const poppins = Poppins({
   subsets: ["latin"],
   variable: "--font-display",
   display: "swap",
-  axes: ["SOFT", "WONK", "opsz"],
+  weight: ["400", "500", "600", "700", "800"],
 });
 
 // Humanist grotesque — used for all UI, body text, labels, nav
@@ -31,7 +31,7 @@ export default function RootLayout({
   return (
     <html
       lang="hu"
-      className={`${fraunces.variable} ${jakartaSans.variable} h-full antialiased`}
+      className={`${poppins.variable} ${jakartaSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
         <Providers>{children}</Providers>
