@@ -11,7 +11,7 @@ const STATUS_CONFIG: Record<
   { label: string; className: string }
 > = {
   not_started: {
-    label: "Nem kezdett el",
+    label: "Nem megkezdett",
     className: "bg-gray-100 text-gray-600 border border-gray-200",
   },
   in_progress: {
